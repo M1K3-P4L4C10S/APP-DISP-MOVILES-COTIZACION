@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "27653053955",
+    "firebase_url": "https://cotizacion-3ffa3-default-rtdb.firebaseio.com",
+    "project_id": "cotizacion-3ffa3",
+    "storage_bucket": "cotizacion-3ffa3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:27653053955:android:c743eabf0055578f0e7836",
+        "android_client_info": {
+          "package_name": "com.example.cotizacion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIebMSGUyHmZ4FUtpMx02OqqRgQB0JDBg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Cotizacion</string>
+    <string name="login_background_description">Fondo de login</string>
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="email_hint">Correo electrónico</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="login_button_text">Iniciar Sesión</string>
+    <string name="register_button_text">Registrarse</string>
+
+    <!-- Para registrar_activity.xml -->
+    <string name="register_title">Registro de Usuario</string>
+    <string name="name_hint">Nombre completo</string>
+    <string name="phone_hint">Teléfono</string>
+    <string name="back_button_text">Regresar</string>
+
+    <string name="registrar_admin">Registrar nuevo administrador</string>
+    <string name="nombre">Nombre</string>
+    <string name="correo_electronico">Correo electrónico</string>
+    <string name="telefono">Teléfono</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="crear_admin">Crear administrador</string>
+    <string name="bienvenido_cliente">Bienvenido, Cliente</string>
+    <string name="funciones_cliente">Aquí irán las funciones disponibles para los clientes.</string>
+
+    <string name="tipos_evento">TIPOS DE EVENTO</string>
+    <string name="evento_basico">EVENTO BASICO</string>
+    <string name="evento_intermedio">EVENTO INTERMEDIO</string>
+    <string name="evento_avanzado">EVENTO AVANZADO</string>
+    <string name="cerrar_sesion">Cerrar sesión</string>
+    <string name="paquetes_titulo">PAQUETE</string>
+    <string name="texto_caja">Texto editable</string>
+    <string name="btn_solicitar">Solicitar</string>
+    <string name="paquete_basico">PAQUETE BASICO</string>
+    <string name="paquete_intermedio">PAQUETE INTERMEDIO</string>
+    <string name="paquete_avanzado">PAQUETE AVANZADO</string>
+    <string name="btn_regresar">Regresar</string>
+    <string name="titulo_notificaciones">Notificaciones recibidas</string>
+    <string name="titulo_notificacion">Título</string>
+    <string name="mensaje_notificacion">Mensaje</string>
+    <string name="fecha_hora_notificacion">Fecha y hora</string>
+    <string name="texto_notificacion">Texto de notificación</string>
+    <string name="servicio">Servicio</string>
+    <string name="mensaje">Mensaje</string>
+    <string name="fecha">Fecha</string>
+
+
+    <!-- AdminMenuActivity -->
+    <string name="admin_background">Fondo del menú administrador</string>
+    <string name="cotizaciones">Cotizaciones</string>
+    <string name="registrar_usuario">Registrar usuario</string>
+    <string name="fechas_disponibles">Fechas disponibles</string>
+    <string name="titulo_placeholder">Título</string>
+    <string name="mensaje_placeholder">Mensaje</string>
+    <string name="fecha_placeholder">Fecha</string>
+    <string name="titulo_paquetes">PAQUETES</string>
+    <string name="regresar">regresar</string>
+    <string name="escoge_la_fecha">Escoge la fecha</string>
+    <string name="nombre_cliente">Nombre</string>
+    <string name="servicio_realizado">Servicio</string>
+    <string name="mensaje_cliente">Solicita Cotizacion</string>
+    <string name="fecha_solicitud">fecha</string>
+    <string name="limpiar">Limpiar</string>
+
+
+
+
+</resources>
