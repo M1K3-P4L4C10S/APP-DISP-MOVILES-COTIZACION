@@ -62,7 +62,7 @@
     <string name="limpiar">Limpiar</string>
     <string name="logo_description">Descripción del logo</string>
 
-
+    <string name="cd_header">Imagen de fondo del menú</string>
 
 
 </resources>
