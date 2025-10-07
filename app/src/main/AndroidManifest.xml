@@ -26,13 +26,30 @@
         <activity android:name=".RegisterActivity" android:screenOrientation="portrait" />
         <activity android:name=".AdminActivity" android:screenOrientation="portrait" />
         <activity android:name=".MenuActivity" android:screenOrientation="portrait" />
-        <activity android:name=".MenuOpcionUnoActivity" android:screenOrientation="portrait" />
+        <!--<activity android:name=".MenuOpcionUnoActivity" android:screenOrientation="portrait" />-->
         <activity android:name=".MenuOpcionDosActivity" android:screenOrientation="portrait" />
         <activity android:name=".MenuOpcionTresActivity" android:screenOrientation="portrait" />
         <activity android:name=".SolicitudesActivity" android:screenOrientation="portrait" />
         <activity android:name=".AdminMenuActivity" android:screenOrientation="portrait" />
         <activity android:name=".AdminCalendarActivity" android:screenOrientation="portrait" />
         <activity android:name=".ClienteCalendarActivity" android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".MenuOpcionUnoActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:scheme="com.example.cotizacion"
+                    android:host="checkout"
+                    android:pathPattern="/.*" />
+            </intent-filter>
+        </activity>
+
+
 
         <service
             android:name=".MyFirebaseMessagingService"
